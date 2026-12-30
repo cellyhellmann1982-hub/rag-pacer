@@ -1,0 +1,36 @@
+(?d)*.NICHT-NUTZEN-PC-ist-Master.db
+!yarn.lock
+!poetry.lock
+!uv.lock
+!Cargo.lock
+!bun.lock
+!Gemfile.lock
+!composer.lock
+!flake.lock
+!pdm.lock
+!Pipfile.lock
+(?d)node_modules
+(?d).venv
+(?d)venv
+(?d)__pycache__
+(?d).cache
+(?d)*.tmp
+(?d)~$*
+(?d)Thumbs.db
+(?d)desktop.ini
+(?d).DS_Store
+(?d)CacheClip
+(?d)ProxyMedia
+(?d)OptimizedMedia
+(?d).gallery
+Resolve Disk Database
+Resolve Project Library
+(?d)*.lock
+(?d)*.db-journal
+(?d)*.db-wal
+(?d)*.db-shm
+(?d)*.sqlite-journal
+(?d)*.sqlite-wal
+(?d)*.sqlite-shm
+(?d)*.sqlite3-wal
+(?d)*.sqlite3-shm

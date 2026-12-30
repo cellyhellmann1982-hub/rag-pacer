@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: mh-p-rag2027-navi
+created: 2026-11-20T19:07:12+01:00
